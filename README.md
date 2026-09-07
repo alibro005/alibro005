@@ -2,13 +2,7 @@
 
 _Computer Science Student | AI & Data Science_
 
-I’m a Computer Science student interested in AI, machine learning, data, and backend development. I enjoy turning what I learn into practical projects and continuously improving my problem-solving and software development skills.
-
-## About
-
-- Building projects with Python, SQL, machine learning, and backend technologies
-- Exploring AI and data-driven applications
-- Learning through open-source contributions and real-world projects
+I am a Computer Science student focused on AI, machine learning, data, and backend development. I build practical projects while continuously improving my problem-solving and engineering skills.
 
 ## Technologies
 
@@ -76,61 +70,17 @@ I’m a Computer Science student interested in AI, machine learning, data, and b
   </tr>
 </table>
 
-## Projects
 
-<details>
-<summary><a href="https://qumly.me/"><strong>Qumly</strong></a>  ~  An AI-powered SQL assistant that turns natural language into safe SQL, runs queries, and explains results in English.</summary>
+## Currently Learning
 
-<br>
-
-**Technologies:** Python, FastAPI, React, SQL, Groq API
-
-**Features:**
-- Natural language to SQL
-- Safe SQL validation
-- Query execution
-- SQL explanation
-- Clarification Handling
-
-</details>
-
-<details>
-<summary><a href="https://cardio-predict-gamma.vercel.app/"><strong>CardioPredict</strong></a>  ~  An end-to-end machine learning application for heart disease prediction using classification.</summary>
-
-<br>
-
-**Technologies:** Python, Pandas, NumPy, Scikit-learn, FastAPI
-
-**Features:**
-- Data preprocessing
-- Exploratory data analysis
-- Classification model
-- Model evaluation
-- Prediction pipeline
-
-
-</details>
-
-<details>
-<summary><a href="https://github.com/alibro005/Hospital-Management-System"><strong>Hospital Management System</strong></a>  ~  A Python desktop application with MySQL using Object-Oriented Programming (OOP).</summary>
-
-<br>
-
-**Technologies:** Python, MySQL, OOP
-
-**Features:**
-- Patient management
-- Doctor management
-- Appointment management
-- MySQL database integration
-- Desktop GUI
-
-
-</details>
+- Machine Learning Model Development
+- AI Application Development
+- Data Analysis with Pandas & NumPy
+- REST API Development
 
 ## Open Source
 
-I am interested in contributing to open-source projects and learning through real-world codebases and collaboration.
+Interested in contributing to open-source projects and learning through real-world codebases and collaboration.
 
 ## Connect
 
