@@ -87,7 +87,7 @@ Interested in contributing to open-source projects and learning through real-wor
 <p align="left">
   <a href="https://www.linkedin.com/in/alibro005"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="32" alt="LinkedIn"></a>
   &nbsp;&nbsp;
-  <a href="https://alibro.netlify.app"><img src="assets/portfolio.png" width="32" alt="Portfolio"></a>
+  <a href="https://alibro.netlify.app"><img src="assets/portfolio.jpg" width="32" alt="Portfolio"></a>
   &nbsp;&nbsp;
   <a href="mailto:ali.siddiqui9@outlook.com"><img src="assets/email.png" width="32" alt="Email"></a>
 </p>
