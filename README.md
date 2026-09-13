@@ -80,7 +80,7 @@ I am a Computer Science student focused on AI, machine learning, data, and backe
 
 ## Open Source
 
-Interested in contributing to open-source projects and learning through real-world codebases and collaboration.
+Actively contributing to open-source projects to gain experience working with real-world codebases, issues, pull requests, and collaborative development.
 
 ## Connect
 
