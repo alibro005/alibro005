@@ -2,7 +2,7 @@
 <h1>
   <a href="https://www.linkedin.com/in/alibro005/">Muhammad Ali Siddiqui</a>
   <a href="https://alibro005.github.io/contribs">
-    <img src="assets/os.svg" width="300" height="38" alt="Open Source Contributions" align="right" />
+    <img src="assets/os.svg" width="200" height="36" alt="Open Source Contributions" align="right" />
   </a>
 </h1>
 
