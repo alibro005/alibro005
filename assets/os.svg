@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="302" height="52" viewBox="0 0 302 52">
+  <a href="https://github.com/search?q=author%3Aalibro005+is%3Apr+-user%3Aalibro005&amp;type=pullrequests"
+     target="_blank">
+    <rect x="2" y="2" width="298" height="48" rx="24"
+          fill="#15131B" stroke="#A98AFB" stroke-width="1.5"/>
+
+    <!-- Sparkle -->
+    <path d="M18 26 L25 23 L28 16 L31 23 L38 26 L31 29 L28 36 L25 29 Z"
+          fill="#BD8CFF"/>
+
+    <!-- Text -->
+    <text x="47" y="31.5" fill="#FFFFFF"
+          font-family="Arial, sans-serif"
+          font-size="16" font-weight="600"
+          textLength="209" lengthAdjust="spacingAndGlyphs">Open Source Contributions</text>
+
+    <!-- External link icon -->
+    <g transform="translate(263 16)" fill="none"
+       stroke="#BD8CFF" stroke-width="2"
+       stroke-linecap="round" stroke-linejoin="round">
+      <path d="M11 3h7v7"/>
+      <path d="M18 3L9 12"/>
+      <path d="M15 11v6H3V5h6"/>
+    </g>
+  </a>
+</svg>
